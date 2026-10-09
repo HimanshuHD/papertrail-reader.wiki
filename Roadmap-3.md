@@ -4,10 +4,26 @@ Status: Planned.
 Parent: [#107](https://github.com/HimanshuHD/papertrail-reader/issues/107)
 Release version/date: not committed.
 
+
+## Baseline
+v2.0.0 is released. Roadmap 2 #16 measurement acceptance remains separately tracked.
+
+
 ## Goals
 1. Establish dependable staging-to-production delivery.
 2. Add isolated multi-document reading.
 3. Improve developer diagnostics and record performance budgets.
+
+## Progressive increments
+| Phase | Scope | Issues |
+| --- | --- | --- |
+| Preparation | Wiki publication and ownership | #146 |
+| Preparation | Delivery recovery, versioned promotion and rollback | #26, #32, #44 |
+| Preparation | Staging integration, PR previews and stable staging URL | #130 |
+| Preparation | Formal staging/release browser-gate acceptance | #129 |
+| Developer tooling | Developer-only performance panel | #167 |
+| Workspace | Independent document tabs and session restoration | #17 |
+| Workspace | Split view and portable annotation export | #18 |
 
 ## Phase 1 — Preparation
 Proposed milestone: Roadmap 3 — Preparation.
