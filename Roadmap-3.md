@@ -7,7 +7,7 @@ Release date and final Roadmap 3 version: not committed.
 
 ## Baseline
 
-v2.0.0 is released and Roadmap 2 is closed.
+v2.0.0 is released. Roadmap 2 is marked release delivered; reliability closure pending. Remaining measurements stay explicitly tracked rather than accepted as completed.
 
 Remaining #16 performance/reliability measurements were transferred to this roadmap's later phase; they are not marked completed.
 
@@ -21,7 +21,7 @@ The shared staging/production publisher is activated on main. Main/staging have 
 
 - #202 is merged. Main source `6e08463` is published; final candidate `38543009222`, metadata acceptance `38543023496` and current-main manual candidate `38544645993` passed. Production/staging receipts agree and temporary preview #204 is retired.
 - Repeated publication attempts use distinct artifacts and preserve both stable channels and required retirements. Synthetic preview PDF/EPUB notes remain separate from production/staging notes; native folder functionality is owner-accepted.
-- A bounded read-only queue hold `38565192977` exposed the remaining #44 defect: cancellation was acknowledged while the production publisher was queued, but `always()` kept it eligible and it deployed after the hold. [PR #205](https://github.com/HimanshuHD/papertrail-reader/pull/205) adds `!cancelled()` guards and retains regression/evidence/operator details. Corrected live cancellation/retry acceptance is pending.
+- A bounded read-only queue hold `38565192977` exposed the remaining #44 defect: cancellation was acknowledged while the production publisher was queued, but `always()` kept it eligible and it deployed after the hold. [PR #205](https://github.com/HimanshuHD/papertrail-reader/pull/205) adds `!cancelled()` guards and retains regression/evidence/operator details. Full frontend/Browser E2E/Candidate validation [38566093355](https://github.com/HimanshuHD/papertrail-reader/actions/runs/38566093355) passed on source `a66ca7f`; owner merge and corrected live cancellation/retry acceptance remain pending.
 - [Sync PR #203](https://github.com/HimanshuHD/papertrail-reader/pull/203) has passing candidate validation and preserves staging measurement/release files. Merge #205 first, refresh #203 from latest main, then verify staging integration/publication.
 - Draft-preview lifecycle flags and retirement are acknowledged. Manual visual acceptance of the draft footer notice remains unverified.
 - #175 coordinates final reconciliation; #130 closes only after delivery acceptance. Milestone 10 also contains #193 for explicit visual-baseline adoption/approval. #32 retains broader versioned-release requirements; this increment does not complete them.
