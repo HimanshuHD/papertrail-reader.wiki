@@ -15,16 +15,16 @@ Wiki publication/tracking migration #146 and the earlier release-only Browser E2
 
 Staging implementation #170, browser corrections #172 and channel-URL reporting #174 are merged. Stable staging and manual preview #173 are accepted. Cleanup run 38363760524 succeeded and preview #173 is retired.
 
-The shared staging/production publisher is activated on main. Main/staging have an active strict Candidate validation ruleset. Controlled staging rollback/hold/restoration, acknowledged reconciliation no-op, channel-specific synthetic PDF/EPUB metadata isolation and owner native-folder access are recorded. Queued-cancellation recovery and final staging synchronization remain open.
+The shared staging/production publisher is activated on main. Main/staging have an active strict Candidate validation ruleset. Controlled staging rollback/hold/restoration, acknowledged reconciliation no-op, channel-specific synthetic PDF/EPUB metadata isolation and owner native-folder access are recorded. Queued-cancellation recovery and staging synchronization are accepted; the #206 lifecycle correction still needs reviewed default-main activation.
 
 ## Delivery closure checkpoint — 14 October 2026
 
-- #202 is merged. Main source `6e08463` is published; final candidate `38543009222`, metadata acceptance `38543023496` and current-main manual candidate `38544645993` passed. Production/staging receipts agree and temporary preview #204 is retired.
-- Repeated publication attempts use distinct artifacts and preserve both stable channels and required retirements. Synthetic preview PDF/EPUB notes remain separate from production/staging notes; native folder functionality is owner-accepted.
-- A bounded read-only queue hold `38565192977` exposed the remaining #44 defect: cancellation was acknowledged while the production publisher was queued, but `always()` kept it eligible and it deployed after the hold. [PR #205](https://github.com/HimanshuHD/papertrail-reader/pull/205) adds `!cancelled()` guards and retains regression/evidence/operator details. Full frontend/Browser E2E/Candidate validation [38566093355](https://github.com/HimanshuHD/papertrail-reader/actions/runs/38566093355) passed on source `a66ca7f`; owner merge and corrected live cancellation/retry acceptance remain pending.
-- [Sync PR #203](https://github.com/HimanshuHD/papertrail-reader/pull/203) has passing candidate validation and preserves staging measurement/release files. Merge #205 first, refresh #203 from latest main, then verify staging integration/publication.
-- Draft-preview lifecycle flags and retirement are acknowledged. Manual visual acceptance of the draft footer notice remains unverified.
-- #175 coordinates final reconciliation; #130 closes only after delivery acceptance. Milestone 10 also contains #193 for explicit visual-baseline adoption/approval. #32 retains broader versioned-release requirements; this increment does not complete them.
+- #205 main source ba29ae9 is published; 38572316862 attempt 1 passed live identity/assets and receipt. #203 is merged to staging 726f987; candidate 38573122270 and integration 38573601134 passed both browser shards, publication and acknowledgement.
+- #44 is accepted and closed. Read-only queue hold 38577359506 concurrently queued main/staging publication and #207 retirement. Main publisher 115898014364 cancelled with zero steps; supported main retry 115898621881 and staging retry 115898091492 succeeded as acknowledged no-ops. Retirement 38577452038/job 115899610165 performed a real deployment. Final desired state equals receipt, preserving both stable sources and all required retired previews.
+- #175 is accepted and closed. Native-folder owner confirmation and synthetic channel-specific PDF/EPUB metadata/file-access isolation are retained. Live Chromium runner 38576939397/job 115896415611 verified draft:true, exact PR #207/published SHA and the rendered draft notice; screenshot/status artifact 11901645360 retains evidence. #207 closed without merge and its retired page links to staging. Cloud-browser channel.json blocking is not misrepresented as a visual pass.
+- [PR #206](https://github.com/HimanshuHD/papertrail-reader/pull/206) fixes false closed/draft metadata failures while retaining required ready-PR validation and provenance. 77 pipeline and 316 unit/component tests pass. Final source 2d89f9c passed CI 38578346243. Draft and closed disposable-PR lifecycle jobs skipped correctly; ready metadata verified its real candidate.
+- #130 remains in progress until reviewed #206 staging merge/integration and default-main promotion/activation. Milestone 10 remains open for this work and #193 exact visual-baseline approval. Captures are evidence, not owner approval; no baselines were changed.
+- #32 retains broader versioned-release requirements. #16 measurements remain deferred to the later reliability phase. Published v2.1.0 and its tag are unchanged. Dated failure/pending checkpoints remain historical evidence.
 
 ## Goals
 
@@ -42,7 +42,7 @@ The shared staging/production publisher is activated on main. Main/staging have 
 | [Multiple-document workspace](https://github.com/HimanshuHD/papertrail-reader/milestone/8)                                               | Independent tabs, session restoration, split view and export             | #17, #18              |
 | [Performance and reliability](https://github.com/HimanshuHD/papertrail-reader/milestone/9)                                               | Developer diagnostics and measured performance/reliability evidence      | #167, #16             |
 
-Milestone 10 is created and assigned. #171 is closed; #130, #44, #175 and visual-baseline follow-up #193 remain open. Do not close the milestone while required acceptance remains unfinished.
+Milestone 10 is created and assigned. #171, #44 and #175 are closed; #130 and visual-baseline follow-up #193 remain open. Do not close the milestone while required acceptance remains unfinished.
 
 Milestones and issue checklists hold current progress. This Wiki page records scope, sequence and decisions. Repository planning tables remain historical.
 
@@ -68,7 +68,7 @@ Release acceptance coordinator: [#175](https://github.com/HimanshuHD/papertrail-
 - [#44](https://github.com/HimanshuHD/papertrail-reader/issues/44): validate integrated queue/reconciliation/receipt behavior against real overlapping, missed or cancelled publication, cleanup and no-op recovery.
 - [#175](https://github.com/HimanshuHD/papertrail-reader/issues/175): retain v2.1.0 source/run/preview/production/tag evidence and coordinate final acceptance/reconciliation.
 
-#171 is accepted and closed, including recorded startup-impact measurement. #130, #44 and #175 remain in progress. Design QA report usability #177 is accepted and closed; exact regression-baseline adoption/approval remains separately tracked in #193.
+#171 is accepted and closed, including recorded startup-impact measurement. #44 and #175 are accepted and closed; #130 remains in progress for #206 lifecycle activation. Design QA report usability #177 is accepted and closed; exact regression-baseline adoption/approval remains separately tracked in #193.
 
 ### Progressive delivery
 
@@ -125,7 +125,7 @@ The panel supports measurements; it does not replace browser process-memory prof
 - Accepted main merges promote the saved production artifact and run live verification.
 - Synchronize release/hotfix fixes back to staging and active release branches.
 - Docs-only changes retain validation; publication/full E2E may skip when the website is unchanged.
-- Metadata events cannot satisfy required checks through a skipped gate. The static Candidate validation gate verifies actual current candidate acceptance and rejects ineligible PRs. Automatic preview lifecycle cleanup is activated on main.
+- Metadata events cannot satisfy required checks through a skipped gate. The static Candidate validation gate verifies actual current ready candidate acceptance; #206 skips closed/draft lifecycle jobs and remains pending default-main activation. Automatic preview lifecycle cleanup is activated on main.
 - Use the activated trusted shared publisher for staging, production, previews and recovery; verify channel identity/assets and acknowledgement.
 
 Implement one progressive increment/branch at a time. Minor presentation cleanup to workflow job routing is optional and is not a substitute for acceptance.
