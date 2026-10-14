@@ -4,23 +4,21 @@
 | --- | --- | --- |
 | [[Roadmap-1]] | Completed | First browser PDF release — v1.0.0 |
 | [[Roadmap-2]] | Release delivered; reliability closure pending | PDF/EPUB library, continuity, annotations and insights — v2.0.0 |
-| [[Roadmap-3]] | Planned | Delivery preparation, document workspace and developer diagnostics |
+| [[Roadmap-3]] | In progress — delivery reliability closure | Startup loading released in v2.1.0; reading workspace and developer diagnostics follow |
 
 
 ## Current closure
-[[Roadmap-2]] — release delivered; v2.0.0 is published.
-Complete Roadmap 2 reconciliation and milestone reassignment.
-Remaining #16 measurements are transferred to the later phase of Roadmap 3;
-#129 is completed; remaining staging integration belongs to #130.
+[[Roadmap-3]] — v2.1.0 is released; delivery reliability closure remains open in [Milestone 10](https://github.com/HimanshuHD/papertrail-reader/milestone/10).
+Merge [cancellation guard #205](https://github.com/HimanshuHD/papertrail-reader/pull/205), refresh [main-to-staging sync #203](https://github.com/HimanshuHD/papertrail-reader/pull/203), then verify staging and complete #44/#175/#130 acceptance. Exact visual-baseline adoption/approval #193 remains separate.
 
+Roadmap 2 release is delivered; its remaining #16 measurements are explicitly tracked in the later Roadmap 3 phase and are not marked completed. #129 is completed.
 
-## Next roadmap
-[[Roadmap-3]] — delivery preparation and reading workspace.
-
-Includes staging, publication recovery, versioned promotion/rollback, document tabs, split view/export, developer diagnostics and performance measurements.
-
+## Next increments
+Continue the remaining delivery/versioned-release requirements #26/#32, then independent document tabs #17, split view/export #18, developer diagnostics #167 and measured performance/reliability #16.
+Milestones and issue checklists retain the detailed sequencing and acceptance; no new release date is committed.
 
 ## Release history
+- [v2.1.0 — Startup loading](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0)
 - [v2.0.0 — PDF and EPUB reading library](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.0.0)
 - [v1.0.0 — First browser PDF release](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v1.0.0)
 
