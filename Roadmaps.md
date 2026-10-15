@@ -9,7 +9,7 @@
 
 ## Current closure
 [[Roadmap-3]] — v2.1.0 is released; delivery reliability closure remains open in [Milestone 10](https://github.com/HimanshuHD/papertrail-reader/milestone/10).
-#205 production and #203 staging integration/publication are accepted. #44 controlled overlap/cancellation/retry and #175 rendered draft-preview/release acceptance are completed and closed. Review/merge [lifecycle fix #206](https://github.com/HimanshuHD/papertrail-reader/pull/206), then verify staging integration and reviewed main activation to finish #130. Exact visual-baseline approval #193 remains separate; capture evidence is retained and no baselines were changed.
+#205 production and #203 staging integration/publication are accepted. #44 controlled overlap/cancellation/retry and #175 rendered draft-preview/release acceptance are completed and closed. #206 staging integration/publication is accepted. Review/merge [main activation #208](https://github.com/HimanshuHD/papertrail-reader/pull/208) after current production Browser E2E/Candidate validation passes, then verify main publication/back-sync to finish #130. Exact visual-baseline approval #193 remains separate; capture evidence is retained and no baselines were changed.
 
 Roadmap 2 release is delivered; its remaining #16 measurements are explicitly tracked in the later Roadmap 3 phase and are not marked completed. #129 is completed.
 
