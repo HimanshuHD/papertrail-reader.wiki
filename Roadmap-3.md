@@ -17,7 +17,15 @@ Staging implementation #170, browser corrections #172 and channel-URL reporting 
 
 The shared staging/production publisher is activated on main. Main/staging have an active strict Candidate validation ruleset. Controlled staging rollback/hold/restoration, acknowledged reconciliation no-op, channel-specific synthetic PDF/EPUB metadata isolation and owner native-folder access are recorded. Queued-cancellation recovery and staging synchronization are accepted; the #206 lifecycle correction still needs reviewed default-main activation.
 
-## Delivery closure checkpoint — 14 October 2026
+## Delivery closure checkpoint — 15 October 2026
+
+- Owner merged #206 to staging 08b1925f16d922f3adce761fe5e7a4e9e56854c2. Integration 38679037103 passed both browser shards and publisher 116241495267, including live identity/assets and acknowledgement. Saved desired state equals receipt; production and retired previews are preserved. No new staging error was found.
+- [Main activation PR #208](https://github.com/HimanshuHD/papertrail-reader/pull/208) promotes the five exact reviewed #206 files on hotfix/130-promote-ci-lifecycle, source f8aafd2d2e522488894904135b858a33eb330890. Frontend passed; production Browser E2E/Candidate validation and owner main merge/publication/back-sync remain pending at this checkpoint. #130 stays in progress.
+- Milestone 7 remains open with exactly #26 and #32 (four prior PRs closed). #26 is the delivery parent, with #44 accepted/closed; #32 still needs tag/package validation, versioned release artifacts/immutable URLs and release-specific promotion/rollback/retention acceptance. Existing channel rollback is partial evidence, not completion.
+- #193 remains open for owner review of artifact 11901662525 from run 38578346243/source 2d89f9c. Review comparison.html and the 36 baseline states; explicitly approve the exact set or record actionable findings. The assistant can then prepare a separate reviewed baseline PR and perform stability/staging/production regression acceptance. No baseline approval is inferred from capture or report usability.
+- #44/#175 remain completed. Milestone 10 remains open for #130 activation and #193 baseline acceptance. v2.1.0 and its release tag remain unchanged.
+
+## Historical delivery closure checkpoint — 14 October 2026
 
 - #205 main source ba29ae9 is published; 38572316862 attempt 1 passed live identity/assets and receipt. #203 is merged to staging 726f987; candidate 38573122270 and integration 38573601134 passed both browser shards, publication and acknowledgement.
 - #44 is accepted and closed. Read-only queue hold 38577359506 concurrently queued main/staging publication and #207 retirement. Main publisher 115898014364 cancelled with zero steps; supported main retry 115898621881 and staging retry 115898091492 succeeded as acknowledged no-ops. Retirement 38577452038/job 115899610165 performed a real deployment. Final desired state equals receipt, preserving both stable sources and all required retired previews.
@@ -68,7 +76,7 @@ Release acceptance coordinator: [#175](https://github.com/HimanshuHD/papertrail-
 - [#44](https://github.com/HimanshuHD/papertrail-reader/issues/44): validate integrated queue/reconciliation/receipt behavior against real overlapping, missed or cancelled publication, cleanup and no-op recovery.
 - [#175](https://github.com/HimanshuHD/papertrail-reader/issues/175): retain v2.1.0 source/run/preview/production/tag evidence and coordinate final acceptance/reconciliation.
 
-#171 is accepted and closed, including recorded startup-impact measurement. #44 and #175 are accepted and closed; #130 remains in progress for #206 lifecycle activation. Design QA report usability #177 is accepted and closed; exact regression-baseline adoption/approval remains separately tracked in #193.
+#171 is accepted and closed, including recorded startup-impact measurement. #44 and #175 are accepted and closed; #130 remains in progress for reviewed main activation in #208. Design QA report usability #177 is accepted and closed; exact regression-baseline adoption/approval remains separately tracked in #193.
 
 ### Progressive delivery
 
