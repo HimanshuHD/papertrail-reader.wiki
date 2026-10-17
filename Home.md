@@ -5,10 +5,19 @@ A local-first PDF and EPUB reading library with saved reading positions, bookmar
 ## Current status
 - Latest stable release: [v2.1.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0).
 - Roadmap 2: release delivered; reliability closure pending.
-- Roadmap 3: in progress; startup loading released, delivery reliability closure pending, then reading workspace and developer diagnostics.
+- Roadmap 3: in progress; startup loading and delivery technical acceptance completed. Versioned-release activation and live release acceptance remain before the reading workspace and developer diagnostics increments.
 
-Current closure: [Roadmap 3 delivery checkpoint](https://github.com/HimanshuHD/papertrail-reader/wiki/Roadmap-3) · [Milestone 10](https://github.com/HimanshuHD/papertrail-reader/milestone/10). #205 production and #203 staging publication are accepted; #44 recovery and #175 release acceptance are closed. Review/merge [#206](https://github.com/HimanshuHD/papertrail-reader/pull/206), then activate its lifecycle fix on main to finish #130.
-#193 visual baseline adoption completed through merged #212; staging browser, pixel comparisons and live deployment accepted. Next: reviewed main activation of #211/#212.
+Current checkpoint:
+- #208 main lifecycle activation and production delivery are accepted.
+- #209 main-to-staging ancestry synchronization is merged and verified.
+- #211 versioned-release implementation is merged and accepted on staging.
+- #212 channel-specific visual baselines are merged; staging Browser E2E, pixel comparisons, publication and live receipt verification passed.
+- #193 is completed and closed. #44/#175 remain accepted and closed.
+- #130 technical acceptance is complete; final Wiki reconciliation remains before issue/milestone closure.
+- #26/#32 remain open in milestone 7 for reviewed main activation and a future owner-approved live versioned-release rehearsal.
+
+Evidence: [staging integration 39004858684](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39004858684).
+Next: complete planning reconciliation, then prepare reviewed main activation of #211/#212.
 
 ## Navigation
 - [[Roadmaps]]
