@@ -3,7 +3,8 @@
 A local-first PDF and EPUB reading library with saved reading positions, bookmarks, highlights, notes and reading insights.
 
 ## Current status
-- Latest stable release: [v2.1.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0).
+- Latest stable release: v2.1.1(https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1). #130/#193/#26/#32 completed. Milestone 7 closed after actual packaging, archive, promotion and genuine rollback acceptance.
+- Previous stable release: [v2.1.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0).
 - Roadmap 2: release delivered; reliability closure pending.
 - Roadmap 3: in progress; startup loading and delivery technical acceptance completed. Versioned-release activation and live release acceptance remain before the reading workspace and developer diagnostics increments.
 
@@ -17,7 +18,7 @@ Current checkpoint:
 - #26/#32 remain open in milestone 7 for reviewed main activation and a future owner-approved live versioned-release rehearsal.
 
 Evidence: [staging integration 39004858684](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39004858684).
-Next: complete planning reconciliation, then prepare reviewed main activation of #211/#212.
+Next: Merge/verify #219, then refine #17 independent document tabs..
 
 ## Navigation
 - [[Roadmaps]]
