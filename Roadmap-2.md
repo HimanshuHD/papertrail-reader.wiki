@@ -1,7 +1,7 @@
 # Roadmap 2 — Reading library expansion
 
 Status: release delivered; reliability closure pending.
-Parent: [#78](https://github.com/HimanshuHD/papertrail-reader/issues/78)
+Parent: [#78](https://github.com/HimanshuHD/papertrail-reader/issues/78);
 Release: [v2.0.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.0.0)
 
 ## Goal
@@ -23,7 +23,7 @@ Expand the PDF reader into a persistent PDF/EPUB library with reading continuity
 - #129: remaining staging/release integration acceptance — Roadmap 3 Preparation.
 - #26/#32/#44: advanced delivery, versioned promotion/rollback and publication recovery — Roadmap 3 Preparation.
 
-These transfers do not claim the remaining work is completed.
+Current reconciliation — 17 October 2026: #129 and #44 are completed and closed. #26/#32 remain open for versioned-release main activation and live acceptance. #16 performance/memory measurements and reliability evidence remain incomplete in Roadmap 3's later phase. The historical transfers above do not imply those measurements are completed.
 
 ## Closure checklist
 - Reassign transferred issues to their Roadmap 3 milestones.
