@@ -1,6 +1,6 @@
 # Roadmap 3 — Delivery preparation and reading workspace
 
-Status: In progress — v2.1.0 is released; startup loading is delivered and delivery reliability closure remains in progress.
+Status: In progress — v2.1.0 is released; startup loading and delivery technical acceptance are completed. Final planning reconciliation, versioned-release main activation and live release acceptance remain.
 Parent: [#107](https://github.com/HimanshuHD/papertrail-reader/issues/107).
 Released increment: [v2.1.0 — startup loading](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0). No further release version/date is committed.
 Release date and final Roadmap 3 version: not committed.
@@ -11,19 +11,36 @@ v2.0.0 is released. Roadmap 2 is marked release delivered; reliability closure p
 
 Remaining #16 performance/reliability measurements were transferred to this roadmap's later phase; they are not marked completed.
 
-Wiki publication/tracking migration #146 and the earlier release-only Browser E2E gate #129 are completed. #130 owns the remaining acceptance of that gate with the staging model.
+Wiki publication/tracking migration #146 and release-only Browser E2E gate #129 are completed. #130's staging-model technical acceptance is complete; final Wiki/planning reconciliation remains.
 
 Staging implementation #170, browser corrections #172 and channel-URL reporting #174 are merged. Stable staging and manual preview #173 are accepted. Cleanup run 38363760524 succeeded and preview #173 is retired.
 
-The shared staging/production publisher is activated on main. Main/staging have an active strict Candidate validation ruleset. Controlled staging rollback/hold/restoration, acknowledged reconciliation no-op, channel-specific synthetic PDF/EPUB metadata isolation and owner native-folder access are recorded. Queued-cancellation recovery and staging synchronization are accepted; the #206 lifecycle correction still needs reviewed default-main activation.
+The shared staging/production publisher is activated on main. Main/staging have an active strict Candidate validation ruleset. Controlled staging rollback/hold/restoration, acknowledged reconciliation no-op, channel-specific synthetic PDF/EPUB metadata isolation and owner native-folder access are recorded. Queued-cancellation recovery and staging synchronization are accepted; 
+The #206 lifecycle correction was activated on main through merged #208, and merged #209 synchronized its ancestry back to staging. Later #211/#212 increments are accepted on staging and still require reviewed main activation.
 
-## Delivery closure checkpoint — 15 October 2026
+
+## Delivery closure checkpoint — 17 October 2026
+
+- #208 main lifecycle activation and production publication are accepted.
+- #209 main-to-staging ancestry synchronization is merged. Integration 38840481631 passed; browser/publication skipped appropriately because content was unchanged.
+- #211 versioned-release implementation is merged as staging 8cea170. Integration 38848364447 passed browser acceptance, publication and live receipt verification.
+- #212 visual baseline adoption is merged as staging 99057754b6fdaad40f7e161ca72d63ce266c0d2a.
+- [Integration 39004858684](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39004858684) passed candidate/tree/checksum verification, both Browser E2E shards (322 passed, 12 skipped), 24 staging capture assertions and all 36 approved staging image comparisons.
+- Staging publication, live identities/critical assets and acknowledgement passed. Desired deployment state equals the successful receipt. Accepted candidate: 39004582263. Production remained unchanged.
+- #193 is completed and closed. #44/#175 remain completed and closed.
+- #130 technical acceptance is complete; final Wiki/planning reconciliation remains before closure. Milestone 10 stays open until that reconciliation is confirmed.
+- Milestone 7 remains open for #26/#32. Implementation is integrated on staging; reviewed main activation and an actual owner-approved tag/package/version-URL/promotion/rollback rehearsal remain.
+- Existing v2.1.0 and its original tag remain unchanged. Roadmap 2 remains release delivered; reliability closure pending because #16 measurement acceptance is separate.
+
+
+## Historical delivery closure checkpoint — 15 October 2026
 
 - Owner merged #206 to staging 08b1925f16d922f3adce761fe5e7a4e9e56854c2. Integration 38679037103 passed both browser shards and publisher 116241495267, including live identity/assets and acknowledgement. Saved desired state equals receipt; production and retired previews are preserved. No new staging error was found.
 - [Main activation PR #208](https://github.com/HimanshuHD/papertrail-reader/pull/208) promotes the five exact reviewed #206 files on hotfix/130-promote-ci-lifecycle, source f8aafd2d2e522488894904135b858a33eb330890. Frontend passed; production Browser E2E/Candidate validation and owner main merge/publication/back-sync remain pending at this checkpoint. #130 stays in progress.
 - Milestone 7 remains open with exactly #26 and #32 (four prior PRs closed). #26 is the delivery parent, with #44 accepted/closed; #32 still needs tag/package validation, versioned release artifacts/immutable URLs and release-specific promotion/rollback/retention acceptance. Existing channel rollback is partial evidence, not completion.
 - #193 remains open for owner review of artifact 11901662525 from run 38578346243/source 2d89f9c. Review comparison.html and the 36 baseline states; explicitly approve the exact set or record actionable findings. The assistant can then prepare a separate reviewed baseline PR and perform stability/staging/production regression acceptance. No baseline approval is inferred from capture or report usability.
 - #44/#175 remain completed. Milestone 10 remains open for #130 activation and #193 baseline acceptance. v2.1.0 and its release tag remain unchanged.
+
 
 ## Historical delivery closure checkpoint — 14 October 2026
 
@@ -50,7 +67,9 @@ The shared staging/production publisher is activated on main. Main/staging have 
 | [Multiple-document workspace](https://github.com/HimanshuHD/papertrail-reader/milestone/8)                                               | Independent tabs, session restoration, split view and export             | #17, #18              |
 | [Performance and reliability](https://github.com/HimanshuHD/papertrail-reader/milestone/9)                                               | Developer diagnostics and measured performance/reliability evidence      | #167, #16             |
 
-Milestone 10 is created and assigned. #171, #44 and #175 are closed; #130 and visual-baseline follow-up #193 remain open. Do not close the milestone while required acceptance remains unfinished.
+Milestone 10: #171, #44, #175 and #193 are completed and closed. #130 remains open only for final Wiki/planning reconciliation; close the milestone only after that reconciliation and GitHub issue closure are confirmed.
+
+Milestone 7 remains open for #26/#32: staging implementation is accepted, while reviewed main activation and live versioned-release acceptance remain.
 
 Milestones and issue checklists hold current progress. This Wiki page records scope, sequence and decisions. Repository planning tables remain historical.
 
@@ -61,7 +80,7 @@ Milestone: [Roadmap 3 — Preparation](https://github.com/HimanshuHD/papertrail-
 - #26: coordinate remaining web-delivery acceptance.
 - #32: tagged commit/version validation, release artifacts, immutable version URLs, explicit promotion/rollback and retention acceptance.
 
-#26 remains the parent delivery tracker. #130/#44 move into the new increment for their remaining live acceptance; that move does not complete their outstanding work or this Preparation milestone.
+#26 remains the parent delivery tracker. #44 is accepted and closed; #130 technical acceptance is complete, with final Wiki reconciliation pending. #32 implementation is merged through #211 on staging. Preparation remains open for reviewed main activation and actual tagged packaging, immutable live version URLs, explicit promotion/rollback and receipt acceptance.
 
 ## Phase 2 — Startup loading and delivery validation
 
@@ -76,7 +95,7 @@ Release acceptance coordinator: [#175](https://github.com/HimanshuHD/papertrail-
 - [#44](https://github.com/HimanshuHD/papertrail-reader/issues/44): validate integrated queue/reconciliation/receipt behavior against real overlapping, missed or cancelled publication, cleanup and no-op recovery.
 - [#175](https://github.com/HimanshuHD/papertrail-reader/issues/175): retain v2.1.0 source/run/preview/production/tag evidence and coordinate final acceptance/reconciliation.
 
-#171 is accepted and closed, including recorded startup-impact measurement. #44 and #175 are accepted and closed; #130 remains in progress for reviewed main activation in #208. Design QA report usability #177 is accepted and closed; exact regression-baseline adoption/approval remains separately tracked in #193.
+#171, #44 and #175 are accepted and closed. #130 technical acceptance is complete, including #208 main activation and #209 synchronization; final Wiki/planning reconciliation remains. Design QA reporting #177 and channel-specific baseline adoption #193 are accepted and closed. #212 staging browser, pixel-comparison and live delivery evidence is recorded in integration 39004858684.
 
 ### Progressive delivery
 
@@ -99,6 +118,8 @@ Production loading progress reflects actual initialization stages and keeps acti
 This increment can supply evidence for package/branch/version consistency, reviewed source promotion, build checksums, exact production/tag identity and known-published channel rollback.
 
 It does not automatically implement tagged-commit workflow validation, distributable release packaging, immutable releases/vX.Y.Z URLs or long-term retention. Keep #32 in Preparation and retain its unchecked criteria unless those capabilities are implemented and exercised. A minor feature release is not proof of every versioned-release requirement.
+
+Current implementation update — 17 October 2026: #211 now implements tagged-source/package validation, checksummed release packaging, immutable version URLs and explicit release promotion/rollback on staging. This later implementation does not retroactively make the original v2.1.0 release a complete rehearsal. Reviewed main activation and a future owner-approved live release exercise remain required; #32 stays open.
 
 ### Completion
 
@@ -133,7 +154,7 @@ The panel supports measurements; it does not replace browser process-memory prof
 - Accepted main merges promote the saved production artifact and run live verification.
 - Synchronize release/hotfix fixes back to staging and active release branches.
 - Docs-only changes retain validation; publication/full E2E may skip when the website is unchanged.
-- Metadata events cannot satisfy required checks through a skipped gate. The static Candidate validation gate verifies actual current ready candidate acceptance; #206 skips closed/draft lifecycle jobs and remains pending default-main activation. Automatic preview lifecycle cleanup is activated on main.
+- Metadata events cannot satisfy required checks through a skipped gate. The static Candidate validation gate verifies actual current ready candidate acceptance. #206's closed/draft lifecycle correction is activated on main through #208. Automatic preview lifecycle cleanup is activated on main.
 - Use the activated trusted shared publisher for staging, production, previews and recovery; verify channel identity/assets and acknowledgement.
 
 Implement one progressive increment/branch at a time. Minor presentation cleanup to workflow job routing is optional and is not a substitute for acceptance.
