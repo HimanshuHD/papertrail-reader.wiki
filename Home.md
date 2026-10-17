@@ -3,22 +3,27 @@
 A local-first PDF and EPUB reading library with saved reading positions, bookmarks, highlights, notes and reading insights.
 
 ## Current status
-- Latest stable release: v2.1.1(https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1). #130/#193/#26/#32 completed. Milestone 7 closed after actual packaging, archive, promotion and genuine rollback acceptance.
+- Latest stable release: [v2.1.1](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1).
 - Previous stable release: [v2.1.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0).
 - Roadmap 2: release delivered; reliability closure pending.
-- Roadmap 3: in progress; startup loading and delivery technical acceptance completed. Versioned-release activation and live release acceptance remain before the reading workspace and developer diagnostics increments.
+- Roadmap 3: in progress; startup loading, delivery validation and versioned-release acceptance are completed. Reading workspace, developer diagnostics and measured performance/reliability remain.
 
 Current checkpoint:
-- #208 main lifecycle activation and production delivery are accepted.
-- #209 main-to-staging ancestry synchronization is merged and verified.
-- #211 versioned-release implementation is merged and accepted on staging.
-- #212 channel-specific visual baselines are merged; staging Browser E2E, pixel comparisons, publication and live receipt verification passed.
-- #193 is completed and closed. #44/#175 remain accepted and closed.
-- #130 technical acceptance is complete; final Wiki reconciliation remains before issue/milestone closure.
-- #26/#32 remain open in milestone 7 for reviewed main activation and a future owner-approved live versioned-release rehearsal.
+- #130, #193, #44 and #175 are completed and closed.
+- #211/#212 delivery tooling and channel-specific visual baselines are activated on main through #213.
+- v2.1.1 was packaged from exact tagged source, checksum-verified, published, archived at an immutable version URL and explicitly promoted.
+- The release-packaging draft-reuse correction was accepted on staging through #217 and activated on main through #218.
+- A genuine rollback restored production from the newer #218 deployment to the acknowledged v2.1.1 package.
+- Live assets and deployment receipts passed verification. Staging, previews and the immutable release archive were preserved.
+- Production and immutable-release PDF positions/bookmarks remained isolated and survived promotion/rollback.
+- #32 and #26 are completed and closed. Milestone 7 is closed.
+- #219 is the final history-only main-to-staging synchronization; it changes no files.
 
-Evidence: [staging integration 39004858684](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39004858684).
-Next: Merge/verify #219, then refine #17 independent document tabs..
+Evidence:
+- [Main integration 39023483103](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39023483103).
+- [Live rollback acceptance 39023626588](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39023626588).
+
+Next: merge and verify #219, then refine #17 independent document tabs and session restoration.
 
 ## Navigation
 - [[Roadmaps]]
