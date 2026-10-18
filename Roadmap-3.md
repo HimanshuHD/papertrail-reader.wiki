@@ -1,6 +1,6 @@
 # Roadmap 3 — Delivery preparation and reading workspace
 
-Status: In progress — v2.1.0 is released; startup loading and delivery technical acceptance are completed. Final planning reconciliation, versioned-release main activation and live release acceptance remain.
+Status: In progress — v2.1.0 startup loading and v2.1.1 versioned delivery are released. Delivery preparation and live release/recovery acceptance are completed; reading workspace, developer diagnostics and measured performance/reliability remain.
 Parent: [#107](https://github.com/HimanshuHD/papertrail-reader/issues/107).
 Released increment: [v2.1.0 — startup loading](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0). No further release version/date is committed.
 Release date and final Roadmap 3 version: not committed.
