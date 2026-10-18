@@ -4,22 +4,27 @@
 | --- | --- | --- |
 | [[Roadmap-1]] | Completed | First browser PDF release — v1.0.0 |
 | [[Roadmap-2]] | Release delivered; reliability closure pending | PDF/EPUB library, continuity, annotations and insights — v2.0.0 |
-| [[Roadmap-3]] | In progress — versioned-release activation and live acceptance | Startup loading and delivery technical acceptance completed; versioned-release acceptance, reading workspace and developer diagnostics remain |
+| [[Roadmap-3]] | In progress — reading workspace and diagnostics/reliability remain | Startup loading, delivery validation and versioned-release acceptance completed through v2.1.1 |
 
 
 ## Current closure
-[[Roadmap-3]] — v2.1.0 is released. Delivery technical acceptance is completed: #208 main activation, #209 ancestry synchronization and #212 staging integration are accepted. #44/#175/#193 are completed and closed.
+[[Roadmap-3]] — v2.1.0 startup loading and v2.1.1 versioned delivery are released. Startup loading, delivery validation, channel-specific visual baseline adoption and versioned-release acceptance are completed.
 
-[Milestone 10](https://github.com/HimanshuHD/papertrail-reader/milestone/10) remains open only for #130's final Wiki/planning reconciliation. After these Wiki updates are confirmed, reconcile #130 and the milestone. Do not describe either as closed until GitHub confirms closure.
+#130, #44, #175 and #193 are completed and closed. All tracked issues in milestone 10 are closed; Milestone 10 is closed.
 
-#211 versioned-release tooling is integrated on staging. Reviewed main activation and future owner-approved live release acceptance remain under #26/#32 in milestone 7.
+#26 and #32 are completed and closed, and milestone 7 is closed. Acceptance includes exact tagged-source packaging, checksum verification, published release assets, an immutable version URL, explicit promotion and a genuine rollback from a later production deployment to v2.1.1.
+
+[Main integration 39023483103](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39023483103) and [rollback acceptance 39023626588](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39023626588) passed. Live assets/receipts, staging/preview preservation and separate production/release PDF positions/bookmarks were verified.
+
+#219 is the final history-only main-to-staging synchronization and changes no files. Its merge/integration is the remaining branch reconciliation step.
 
 Roadmap 2 release is delivered; its remaining #16 measurements are explicitly tracked in the later Roadmap 3 phase and are not marked completed. #129 is completed.
 
 ## Next increments
-Finish reviewed main activation and actual versioned-release acceptance for #26/#32, then independent document tabs #17, split view/export #18, developer diagnostics #167 and measured performance/reliability #16.
+Complete #219's history-only synchronization and verify its integration. Then implement independent document tabs and session restoration #17, followed by split view/export #18, developer diagnostics #167 and measured performance/reliability #16.
 
 ## Release history
+- [v2.1.1 — Versioned delivery and visual regression reliability](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1)
 - [v2.1.0 — Startup loading](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0)
 - [v2.0.0 — PDF and EPUB reading library](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.0.0)
 - [v1.0.0 — First browser PDF release](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v1.0.0)
