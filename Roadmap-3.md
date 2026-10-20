@@ -153,7 +153,7 @@ Milestone: [Roadmap 3 — Multiple-document workspace](https://github.com/Himans
 - #17: independent document tabs and session restoration — accepted through #237/#238.
 - #224: compact workspace, collapsible library, footer and tab UI — accepted with the combined workspace.
 - #239: portable current-document annotation JSON export — accepted through #242. Export is disabled when there are no saved annotations.
-- #240/#18: optional two-document **Split view** — implemented through #243; final delivery acceptance remains open.
+- #240/#18: optional two-document **Split view** — accepted through #245/#246; both issues closed completed.
 - #244: v2.2.0 release preparation and milestone acceptance, implemented through release PR #245.
 
 ### Split view behavior
@@ -185,20 +185,21 @@ Latest release CI [39445651871](https://github.com/HimanshuHD/papertrail-reader/
 
 Owner reviewed and merged #245 at `dcac149b84f74eaf2fa0effb9225ae2da1f7e797`. **Production runs v2.2.0**. Integration [39452365103](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39452365103) verified live identity/assets and acknowledged receipt. Release Browser E2E passed **442 cases, 12 intentional skips, zero failures/flaky cases**.
 
-#246 merged the exact release fixes and main ancestry back to staging; integration [39453494002](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39453494002) is awaiting browser/publication acceptance. Keep #240/#18 open until that acceptance is recorded.
+#246 staging merge `6ea91d71fbad4769bb6434299be5205fa6873ed7` is accepted. Integration [39453494002](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39453494002) passed **442 cases,12 intentional skips,zero failed/flaky**, publication/live identities/assets and acknowledged receipt. Production and staging share accepted tree `6e77ad7cbe6ee1098de5a587e1b0f1aa7f1e0389`, version2.2.0. #240/#18 are closed.
 
 The v2.2.0 GitHub Release draft targets the exact accepted merge. Tag creation, package/checksum verification, published assets and immutable archive remain pending in #244. Latest published GitHub Release remains v2.1.1.
 
-Requested manual Visual QA runs [39453312439](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39453312439) (preview repeat stability) and [39453403779](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39453403779) (staging comparison) retained reports. Repeat stability passed 36 comparisons; older approved snapshots show expected workspace differences. #246 merged during capture, so both correctly mark source evidence stale. This is not current-source acceptance for #230. No baselines were adopted.
+#230 manual-only reporting acceptance is complete. Fresh runs on open #247 used immutable head c82deab3c9dde37e1f3c6ba3035b9a4702791207: [staging39456031607](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39456031607) had24 capture passes and18 passing/18 expected mismatching baseline cases; [preview39455894499](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39455894499) had36 passing repeat-stability comparisons. Both complete artifact sets were independently inspected: evidence=captured, stale=false, missing=[]. Overall visual workflows fail on expected older-baseline differences; no green visual-regression or baseline-adoption claim. Earlier #246 captures remain explicitly historical/stale. The later documentation revision records these immutable results and is not a new capture.
 
 Milestone 8 remains open until release gate #244 is complete, including:
 
-- Accepted delivery of the fixes and reconciliation of #240/#18.
+- [x] Accepted fix delivery and reconciliation of #240/#18 completed.
 - [x] Production identity, assets and acknowledged deployment receipt verified.
 - Exact-tag packaging, reviewed release assets and immutable version verification.
-- Remaining #230 current-source manual report acceptance; manual-only policy is activated on main.
+- [x] #230 current-source manual reporting acceptance completed; policy activated on main.
 - [x] Wiki publication #241 completed; release-state updates maintained.
-- Post-merge #246 staging acceptance for synchronized release metadata and fixes.
+- [x] #246 staging acceptance for synchronized metadata/fixes verified.
+- Owner review/merge of final documentation PR #247; exact remote tag creation and remaining package/archive steps under #244.
 
 Visual QA is manual-only and independent of CI/delivery. Approved baselines remain unchanged.
 
