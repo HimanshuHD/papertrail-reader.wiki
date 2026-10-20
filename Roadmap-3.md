@@ -183,16 +183,22 @@ Latest release CI [39445651871](https://github.com/HimanshuHD/papertrail-reader/
 - Both production-path Browser E2E shards.
 - Candidate validation.
 
-The release candidate is awaiting owner preview/review and merge. **Production remains v2.1.1; v2.2.0 is not yet released.**
+Owner reviewed and merged #245 at `dcac149b84f74eaf2fa0effb9225ae2da1f7e797`. **Production runs v2.2.0**. Integration [39452365103](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39452365103) verified live identity/assets and acknowledged receipt. Release Browser E2E passed **442 cases, 12 intentional skips, zero failures/flaky cases**.
+
+#246 merged the exact release fixes and main ancestry back to staging; integration [39453494002](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39453494002) is awaiting browser/publication acceptance. Keep #240/#18 open until that acceptance is recorded.
+
+The v2.2.0 GitHub Release draft targets the exact accepted merge. Tag creation, package/checksum verification, published assets and immutable archive remain pending in #244. Latest published GitHub Release remains v2.1.1.
+
+Requested manual Visual QA runs [39453312439](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39453312439) (preview repeat stability) and [39453403779](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39453403779) (staging comparison) retained reports. Repeat stability passed 36 comparisons; older approved snapshots show expected workspace differences. #246 merged during capture, so both correctly mark source evidence stale. This is not current-source acceptance for #230. No baselines were adopted.
 
 Milestone 8 remains open until release gate #244 is complete, including:
 
 - Accepted delivery of the fixes and reconciliation of #240/#18.
-- Production identity, assets and acknowledged deployment receipt.
+- [x] Production identity, assets and acknowledged deployment receipt verified.
 - Exact-tag packaging, reviewed release assets and immutable version verification.
-- Remaining #230 main activation and user-dispatched passing/mismatch report acceptance.
-- Wiki publication #241.
-- Synchronization of release metadata and fixes back to staging.
+- Remaining #230 current-source manual report acceptance; manual-only policy is activated on main.
+- [x] Wiki publication #241 completed; release-state updates maintained.
+- Post-merge #246 staging acceptance for synchronized release metadata and fixes.
 
 Visual QA is manual-only and independent of CI/delivery. Approved baselines remain unchanged.
 
