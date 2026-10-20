@@ -150,10 +150,53 @@ The loading feature is visually accepted; current staging/release candidates pas
 
 Milestone: [Roadmap 3 — Multiple-document workspace](https://github.com/HimanshuHD/papertrail-reader/milestone/8).
 
-- #17: independent document tabs and session restoration.
-- #18: split reading/comparison and portable annotation export.
+- #17: independent document tabs and session restoration — accepted through #237/#238.
+- #224: compact workspace, collapsible library, footer and tab UI — accepted with the combined workspace.
+- #239: portable current-document annotation JSON export — accepted through #242. Export is disabled when there are no saved annotations.
+- #240/#18: optional two-document **Split view** — implemented through #243; final delivery acceptance remains open.
+- #244: v2.2.0 release preparation and milestone acceptance, implemented through release PR #245.
 
-Implement session/resource isolation before split view and export. These are later Roadmap 3 increments, not required scope for v2.1.0.
+### Split view behavior
+
+Read two different PDF/EPUB documents with independent navigation, settings and annotations. Only the focused pane owns shortcuts and active reading time. Swap changes pane order; selecting a third tab replaces the focused slot.
+
+Two columns appear when the available reader workspace is at least **960px** wide. Below that, explicit Show controls switch the visible document. Split arrangements are transient across reload; existing per-document saved state remains.
+
+Split view performs no automated text/data comparison, difference highlighting, linked scrolling or synchronized annotations. Three-or-more-pane layouts are outside this increment.
+
+PDF supports two-page viewing. EPUB remains scrolling-only.
+
+Visible split readers remain mounted. Hidden readers retain the five-minute inactive-reader policy. This is lifecycle behavior, not certification of total browser-process memory budgets.
+
+### Acceptance and release state
+
+#243 staging integration failed with **440 passed, 2 failed and 12 skipped**. The failures concerned:
+
+- Chromium 320px: tab-overflow menu extending beyond the viewport.
+- WebKit 1440px: clicking EPUB content did not transfer pane-focus ownership.
+
+Both fixes are included in [PR #245](https://github.com/HimanshuHD/papertrail-reader/pull/245).
+
+Latest release CI [39445651871](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39445651871) passed:
+
+- Frontend validation and build.
+- Both production-path Browser E2E shards.
+- Candidate validation.
+
+The release candidate is awaiting owner preview/review and merge. **Production remains v2.1.1; v2.2.0 is not yet released.**
+
+Milestone 8 remains open until release gate #244 is complete, including:
+
+- Accepted delivery of the fixes and reconciliation of #240/#18.
+- Production identity, assets and acknowledged deployment receipt.
+- Exact-tag packaging, reviewed release assets and immutable version verification.
+- Remaining #230 main activation and user-dispatched passing/mismatch report acceptance.
+- Wiki publication #241.
+- Synchronization of release metadata and fixes back to staging.
+
+Visual QA is manual-only and independent of CI/delivery. Approved baselines remain unchanged.
+
+Diagnostics #167 and broader measured reliability/performance #16 remain in milestone 9.
 
 ## Phase 4 — Developer diagnostics and reliability
 
