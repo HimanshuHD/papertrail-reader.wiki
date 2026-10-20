@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | [[Roadmap-1]] | Completed | First browser PDF release — v1.0.0 |
 | [[Roadmap-2]] | Release delivered; reliability closure pending | PDF/EPUB library, continuity, annotations and insights — v2.0.0 |
-| [[Roadmap-3]] | In progress — reading workspace and diagnostics/reliability remain | Startup loading, delivery validation and versioned-release acceptance completed through v2.1.1 |
+| [[Roadmap-3]] | In progress — workspace release acceptance and diagnostics/reliability remain | Startup loading, delivery validation and versioned-release acceptance completed through v2.1.1 |
 
 
 ## Current closure
@@ -22,7 +22,9 @@ Tabs/session restoration (#17), compact workspace UI (#224) and annotation JSON 
 
 Split view (#240/#18) is implemented through #243. Final staging integration failed with **440 passed, 2 failed and 12 skipped**. Release PR #245 includes fixes for both failures; its latest required CI and both production-path browser shards passed. #240/#18 remain open pending accepted delivery and synchronization of the fixes back to staging.
 
-**v2.2.0 is a release candidate. Production remains v2.1.1, and milestone 8 remains open.**
+**Production v2.2.0 is verified after #245, main integration 39452365103 and acknowledged live receipt. The v2.2.0 GitHub Release remains a draft pending exact-tag packaging; latest published GitHub Release is v2.1.1. Milestone 8 remains open.**
+
+#246 merged the release fixes and main ancestry back to staging; integration 39453494002 is awaiting browser/publication acceptance. Requested manual Visual QA retained reports and 36 passing repeat-stability comparisons, but its source became stale when #246 merged during capture. #230 remains open; no baseline adoption occurred.
 
 Roadmap 2 release is delivered; its remaining #16 measurements are explicitly tracked in the later Roadmap 3 phase and are not marked completed. #129 is completed.
 
@@ -30,12 +32,12 @@ Roadmap 2 release is delivered; its remaining #16 measurements are explicitly tr
 
 Complete v2.2.0 release gate #244:
 
-- Owner preview/review and merge of release PR #245.
-- Verify main integration and production source/version, live assets and acknowledged deployment receipt.
+- [x] Owner reviewed and merged release PR #245.
+- [x] Main integration 39452365103 verified production v2.2.0 source/assets and acknowledged receipt.
 - Verify exact-tag packaging, reviewed release assets/checksum and immutable version delivery.
-- Complete #230's remaining main activation and user-dispatched passing/mismatch report acceptance.
-- Publish and verify Wiki updates under #241.
-- Synchronize release metadata and fixes back to staging.
+- Complete #230 current-source manual passing/mismatch report acceptance; manual-only policy is activated on main.
+- [x] Wiki publication #241 completed; current release-state updates are maintained here.
+- Verify post-merge #246 staging browser/publication acceptance for synchronized release metadata and fixes.
 - Reconcile remaining issues and close milestone 8 after actual acceptance.
 
 After milestone 8 acceptance, proceed to developer diagnostics #167 and measured performance/reliability #16 in milestone 9.
