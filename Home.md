@@ -19,12 +19,12 @@ A local-first PDF and EPUB reading library with saved reading positions, bookmar
 - #32 and #26 are completed and closed. Milestone 7 is closed.
 - #219 main-to-staging history synchronization is complete.
 - Independent document tabs/session restoration (#17), compact workspace UI (#224), and portable annotation JSON export (#239) are accepted on staging.
-- Two-document **Split view** (#240/#18) merged through #243. Its staging integration found two reproducible failures: narrow tab-overflow menu bounds and wide WebKit EPUB pane-focus handling. Fixes are included in release PR #245.
+- Two-document **Split view** (#240/#18) merged through #243. Its staging integration found two reproducible failures: narrow tab-overflow menu bounds and wide WebKit EPUB pane-focus handling. Fixes were accepted through #245/#246; #240 and parent #18 are closed.
 - **v2.2.0 — Multiple-document workspace** is deployed to production after owner merge of #245 at `dcac149b84f74eaf2fa0effb9225ae2da1f7e797`. Candidate validation and 442 browser cases passed (12 intentional skips); integration 39452365103 verified live identity/assets and acknowledged receipt.
-- #246 synchronized the release fixes and main ancestry into staging; its staging integration 39453494002 is awaiting browser/publication acceptance.
+- #246 synchronized the release fixes and main ancestry into staging. Integration 39453494002 passed 442 browser cases, 12 intentional skips, zero failures/flakes, live assets and acknowledged receipt. Production and staging share the accepted v2.2.0 tree.
 - The v2.2.0 GitHub Release draft is prepared against the exact merge. Tag creation, package/checksum verification, published release assets and immutable archive remain pending in #244.
-- Requested manual Visual QA runs retained reports and passing repeat-stability comparisons, but #246 merged during capture; evidence is correctly marked stale. #230 remains open for current-source acceptance. Approved baselines are unchanged.
-- Production runs **v2.2.0**; the latest published GitHub Release remains **v2.1.1** until verified packaging/publication. Milestone 8 remains open for staging acceptance, remaining manual Visual QA and release reconciliation.
+- #230 manual-only Visual QA is completed after fresh runs on open #247: staging 39456031607 retained 24 assertion passes, 18 passing/18 expected mismatching baseline cases; preview 39455894499 passed 36 repeat-stability comparisons. Both report sets have no stale or missing evidence. Overall comparison failures remain visible; no baseline adoption. Earlier #246 captures remain historical/stale.
+- Production runs **v2.2.0**; the latest published GitHub Release remains **v2.1.1** until verified packaging/publication. Milestone 8 remains open for the exact remote tag, verified package/GitHub Release/immutable archive and final documentation PR #247 under #244.
 
 ### Evidence
 
