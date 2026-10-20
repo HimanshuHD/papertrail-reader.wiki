@@ -20,11 +20,11 @@
 
 Tabs/session restoration (#17), compact workspace UI (#224) and annotation JSON export (#239) are accepted on staging.
 
-Split view (#240/#18) is implemented through #243. Final staging integration failed with **440 passed, 2 failed and 12 skipped**. Release PR #245 includes fixes for both failures; its latest required CI and both production-path browser shards passed. #240/#18 remain open pending accepted delivery and synchronization of the fixes back to staging.
+Split view (#240/#18) is implemented through #243. Final staging integration failed with **440 passed, 2 failed and 12 skipped**. Release PR #245 includes fixes for both failures; its latest required CI and both production-path browser shards passed. #240/#18 are now closed after verified #245 production and #246 staging acceptance.
 
 **Production v2.2.0 is verified after #245, main integration 39452365103 and acknowledged live receipt. The v2.2.0 GitHub Release remains a draft pending exact-tag packaging; latest published GitHub Release is v2.1.1. Milestone 8 remains open.**
 
-#246 merged the release fixes and main ancestry back to staging; integration 39453494002 is awaiting browser/publication acceptance. Requested manual Visual QA retained reports and 36 passing repeat-stability comparisons, but its source became stale when #246 merged during capture. #230 remains open; no baseline adoption occurred.
+#246 staging integration 39453494002 passed 442 browser cases, 12 intentional skips, zero failures/flakes, live identity/assets and acknowledged receipt. #230 is closed after fresh current-source reporting on open #247: staging 39456031607 (24 assertion passes,18 baseline passes/18 expected mismatches) and preview 39455894499 (36 stability passes). Reports have stale=false and no missing evidence; overall visual failures remain expected against older baselines. No baseline adoption.
 
 Roadmap 2 release is delivered; its remaining #16 measurements are explicitly tracked in the later Roadmap 3 phase and are not marked completed. #129 is completed.
 
@@ -35,10 +35,12 @@ Complete v2.2.0 release gate #244:
 - [x] Owner reviewed and merged release PR #245.
 - [x] Main integration 39452365103 verified production v2.2.0 source/assets and acknowledged receipt.
 - Verify exact-tag packaging, reviewed release assets/checksum and immutable version delivery.
-- Complete #230 current-source manual passing/mismatch report acceptance; manual-only policy is activated on main.
+- [x] #230 current-source manual reporting acceptance completed; manual-only policy activated on main.
 - [x] Wiki publication #241 completed; current release-state updates are maintained here.
-- Verify post-merge #246 staging browser/publication acceptance for synchronized release metadata and fixes.
-- Reconcile remaining issues and close milestone 8 after actual acceptance.
+- [x] #246 staging browser/publication/live receipt accepted; #240/#18 closed.
+- Owner reviews/merges documentation PR #247 after current required CI.
+- Create the exact remote v2.2.0 tag from the accepted main merge; verify package/assets/checksum, publish the draft and verify immutable archive under #244.
+- Reconcile remaining release acceptance and close milestone 8 afterward.
 
 After milestone 8 acceptance, proceed to developer diagnostics #167 and measured performance/reliability #16 in milestone 9.
 
