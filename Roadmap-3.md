@@ -1,6 +1,6 @@
 # Roadmap 3 — Delivery preparation and reading workspace
 
-Status: In progress — v2.1.0 startup loading and v2.1.1 versioned delivery are released. Delivery preparation and live release/recovery acceptance are completed; reading workspace, developer diagnostics and measured performance/reliability remain.  
+Status: In progress — v2.1.0 startup loading and v2.1.1 versioned delivery are released. Delivery preparation and live release/recovery acceptance are completed; reading workspace is released as v2.2.0; developer diagnostics and measured performance/reliability remain.  
 Parent: [#107](https://github.com/HimanshuHD/papertrail-reader/issues/107).   
 Released increments: [v2.1.0 — startup loading](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0) and [v2.1.1 — versioned delivery and visual regression reliability](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1).  
 Release date and final Roadmap 3 version: not committed.
@@ -187,19 +187,11 @@ Owner reviewed and merged #245 at `dcac149b84f74eaf2fa0effb9225ae2da1f7e797`. **
 
 #246 staging merge `6ea91d71fbad4769bb6434299be5205fa6873ed7` is accepted. Integration [39453494002](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39453494002) passed **442 cases,12 intentional skips,zero failed/flaky**, publication/live identities/assets and acknowledged receipt. Production and staging share accepted tree `6e77ad7cbe6ee1098de5a587e1b0f1aa7f1e0389`, version2.2.0. #240/#18 are closed.
 
-The v2.2.0 GitHub Release draft targets the exact accepted merge. Tag creation, package/checksum verification, published assets and immutable archive remain pending in #244. Latest published GitHub Release remains v2.1.1.
+Latest published GitHub Release is **v2.2.0** (21 October 2026), tagged at exact accepted main merge dcac149b84f74eaf2fa0effb9225ae2da1f7e797. Package run39459183661 passed; checksum `1fa65c217ff552d96613034a6455d033da250ef4dc037a31ed41e8b40f6546e0`, both manifests and payload hashes independently verified. Archive run39535141495 passed live identity/assets checks and acknowledged receipt 4ae87ce. Production/staging/v2.1.1 were preserved. The archived app opens ready with Release archive · v2.2.0. Owner merged documentation #247; documentation-only integration passed. No explicit package promotion or new rollback rehearsal was performed for this version.
 
 #230 manual-only reporting acceptance is complete. Fresh runs on open #247 used immutable head c82deab3c9dde37e1f3c6ba3035b9a4702791207: [staging39456031607](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39456031607) had24 capture passes and18 passing/18 expected mismatching baseline cases; [preview39455894499](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39455894499) had36 passing repeat-stability comparisons. Both complete artifact sets were independently inspected: evidence=captured, stale=false, missing=[]. Overall visual workflows fail on expected older-baseline differences; no green visual-regression or baseline-adoption claim. Earlier #246 captures remain explicitly historical/stale. The later documentation revision records these immutable results and is not a new capture.
 
-Milestone 8 remains open until release gate #244 is complete, including:
-
-- [x] Accepted fix delivery and reconciliation of #240/#18 completed.
-- [x] Production identity, assets and acknowledged deployment receipt verified.
-- Exact-tag packaging, reviewed release assets and immutable version verification.
-- [x] #230 current-source manual reporting acceptance completed; policy activated on main.
-- [x] Wiki publication #241 completed; release-state updates maintained.
-- [x] #246 staging acceptance for synchronized metadata/fixes verified.
-- Owner review/merge of final documentation PR #247; exact remote tag creation and remaining package/archive steps under #244.
+Workspace release gates are verified in #244; final issue/milestone reconciliation completes this phase. Saved-data namespace isolation is retained in the exact tagged source and accepted unit coverage; this archive operation did not mutate user reading data. No fresh seeded-data browser persistence rehearsal is claimed.
 
 Visual QA is manual-only and independent of CI/delivery. Approved baselines remain unchanged.
 
