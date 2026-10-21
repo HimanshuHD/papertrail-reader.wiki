@@ -3,10 +3,10 @@
 A local-first PDF and EPUB reading library with saved reading positions, bookmarks, highlights, notes and reading insights.
 
 ## Current status
-- Latest published GitHub Release: [v2.1.1](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1).
-- Previous stable release: [v2.1.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0).
+- Latest published GitHub Release: [v2.2.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.2.0).
+- Previous stable release: [v2.1.1](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1).
 - Roadmap 2: release delivered; reliability closure pending.
-- Roadmap 3: In progress. Startup loading, delivery validation and versioned-release acceptance are complete. The multiple-document workspace is implemented; v2.2.0 release acceptance, developer diagnostics and measured performance/reliability remain.
+- Roadmap 3: In progress. Startup loading, delivery validation and versioned-release acceptance are complete. The multiple-document workspace is implemented; v2.2.0 is published and archived. Developer diagnostics and measured performance/reliability remain.
 
 ### Current checkpoint
 - #130, #193, #44 and #175 are completed and closed.
@@ -22,9 +22,9 @@ A local-first PDF and EPUB reading library with saved reading positions, bookmar
 - Two-document **Split view** (#240/#18) merged through #243. Its staging integration found two reproducible failures: narrow tab-overflow menu bounds and wide WebKit EPUB pane-focus handling. Fixes were accepted through #245/#246; #240 and parent #18 are closed.
 - **v2.2.0 — Multiple-document workspace** is deployed to production after owner merge of #245 at `dcac149b84f74eaf2fa0effb9225ae2da1f7e797`. Candidate validation and 442 browser cases passed (12 intentional skips); integration 39452365103 verified live identity/assets and acknowledged receipt.
 - #246 synchronized the release fixes and main ancestry into staging. Integration 39453494002 passed 442 browser cases, 12 intentional skips, zero failures/flakes, live assets and acknowledged receipt. Production and staging share the accepted v2.2.0 tree.
-- The v2.2.0 GitHub Release draft is prepared against the exact merge. Tag creation, package/checksum verification, published release assets and immutable archive remain pending in #244.
+- v2.2.0 exact tag/package verified and GitHub Release published on 21 October 2026. Packaging 39459183661; archive 39535141495 passed live identity/assets and acknowledged receipt 4ae87ce. Production/staging/v2.1.1 preserved.
 - #230 manual-only Visual QA is completed after fresh runs on open #247: staging 39456031607 retained 24 assertion passes, 18 passing/18 expected mismatching baseline cases; preview 39455894499 passed 36 repeat-stability comparisons. Both report sets have no stale or missing evidence. Overall comparison failures remain visible; no baseline adoption. Earlier #246 captures remain historical/stale.
-- Production runs **v2.2.0**; the latest published GitHub Release remains **v2.1.1** until verified packaging/publication. Milestone 8 remains open for the exact remote tag, verified package/GitHub Release/immutable archive and final documentation PR #247 under #244.
+- Production and latest GitHub Release are **v2.2.0**. Documentation #247 is merged. Final release/milestone acceptance is recorded in #244.
 
 ### Evidence
 
@@ -36,7 +36,7 @@ A local-first PDF and EPUB reading library with saved reading positions, bookmar
 
 ### Next
 
-Complete release gate #244, then proceed to developer diagnostics #167 and measured performance/reliability #16 in milestone 9.
+Proceed to developer diagnostics #167 and measured performance/reliability #16 in milestone 9.
 
 Split view supports independent reading; it performs no automated text/data comparison.
 
