@@ -191,7 +191,7 @@ Latest published GitHub Release is **v2.2.0** (21 October 2026), tagged at exact
 
 #230 manual-only reporting acceptance is complete. Fresh runs on open #247 used immutable head c82deab3c9dde37e1f3c6ba3035b9a4702791207: [staging39456031607](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39456031607) had24 capture passes and18 passing/18 expected mismatching baseline cases; [preview39455894499](https://github.com/HimanshuHD/papertrail-reader/actions/runs/39455894499) had36 passing repeat-stability comparisons. Both complete artifact sets were independently inspected: evidence=captured, stale=false, missing=[]. Overall visual workflows fail on expected older-baseline differences; no green visual-regression or baseline-adoption claim. Earlier #246 captures remain explicitly historical/stale. The later documentation revision records these immutable results and is not a new capture.
 
-Workspace release gates are verified in #244; final issue/milestone reconciliation completes this phase. Saved-data namespace isolation is retained in the exact tagged source and accepted unit coverage; this archive operation did not mutate user reading data. No fresh seeded-data browser persistence rehearsal is claimed.
+Workspace release gate #244 is completed and closed. Milestone 8 is closed with zero open and 20 closed issues/PRs (21 October 2026). Saved-data namespace isolation is retained in the exact tagged source and accepted unit coverage; this archive operation did not mutate user reading data. No fresh seeded-data browser persistence rehearsal is claimed.
 
 Visual QA is manual-only and independent of CI/delivery. Approved baselines remain unchanged.
 
