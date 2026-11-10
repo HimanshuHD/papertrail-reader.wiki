@@ -1,9 +1,14 @@
 # Roadmap 3 — Delivery preparation and reading workspace
 
-Status: In progress — v2.1.0 startup loading and v2.1.1 versioned delivery are released. Delivery preparation and live release/recovery acceptance are completed; reading workspace is released as v2.2.0; developer diagnostics and measured performance/reliability remain.  
-Parent: [#107](https://github.com/HimanshuHD/papertrail-reader/issues/107).   
-Released increments: [v2.1.0 — startup loading](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0) and [v2.1.1 — versioned delivery and visual regression reliability](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1).  
-Release date and final Roadmap 3 version: not committed.
+**Status** — Final release review. Milestones 7, 10 and 8 are closed.
+Milestone 9 remains open for [#16](https://github.com/HimanshuHD/papertrail-reader/issues/16).
+
+**Released increments** — [v2.1.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.0)
+startup loading, [v2.1.1](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.1.1)
+versioned delivery, and [v2.2.0](https://github.com/HimanshuHD/papertrail-reader/releases/tag/v2.2.0)
+multiple-document workspace.
+
+**Proposed final release** — v2.3.0, pending scope acceptance and release delivery.
 
 ## Baseline
 
@@ -207,6 +212,13 @@ Milestone: [Roadmap 3 — Performance and reliability](https://github.com/Himans
 The panel provides lifecycle timings, resource counters, supported memory readings and local JSON export. Default production builds exclude diagnostic instrumentation. Unavailable metrics are labelled accurately. Document content and annotation text are excluded from exports.
 
 The panel supports measurements; it does not replace browser process-memory profiling or heap snapshots.
+
+**Final increment.** #167 completed opt-in diagnostics. #304 closed after
+owner manual acceptance and staging verification. Staging includes the PDF
+component window, EPUB cleanup and scroll work, EPUB compatibility and fonts,
+compact notices and document links. #16 tracks final acceptance of the
+generated workload targets and their evidence scope.
+[Release and issue inventory](https://github.com/HimanshuHD/papertrail-reader/pull/319)
 
 ## Delivery model
 
